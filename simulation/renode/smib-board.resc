@@ -1,0 +1,13 @@
+# SMIB STM32F407VET6 bootloader simulation script.
+
+mach create "smib"
+machine LoadPlatformDescription @simulation/renode/smib-board.repl
+showAnalyzer sysbus.usart2
+
+logLevel 3
+
+sysbus LoadELF @firmware/build/bootloader/smib_bootloader.elf
+start
+
+echo "SMIB bootloader loaded. UART2 is the debug/update console."
+echo "Type 'browse' into the UART analyzer to get the discovery response."

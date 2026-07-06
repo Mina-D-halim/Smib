@@ -1,0 +1,10 @@
+# SMIB STM32F407VET6 platform-only script.
+# Use this before the bootloader ELF is built.
+
+mach create "smib"
+machine LoadPlatformDescription @simulation/renode/smib-board.repl
+showAnalyzer sysbus.usart2
+
+logLevel 3
+
+echo "SMIB platform loaded. Build firmware/bootloader before loading ELF."

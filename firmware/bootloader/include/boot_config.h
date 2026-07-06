@@ -1,0 +1,28 @@
+#ifndef SMIB_BOOT_CONFIG_H
+#define SMIB_BOOT_CONFIG_H
+
+#define SMIB_BOOT_APP_ID              "E2SUF4_BOOT"
+#define SMIB_BOOT_VERSION             "1.3"
+#define SMIB_APP_EXPECTED_ID          "E2SUF4_JSMIB"
+
+#define SMIB_FLASH_BASE               0x08000000UL
+#define SMIB_FLASH_SIZE               (512UL * 1024UL)
+
+#define SMIB_BOOTLOADER_BASE          0x08000000UL
+#define SMIB_BOOTLOADER_SIZE          (64UL * 1024UL)
+#define SMIB_CONFIG_BASE              0x08010000UL
+#define SMIB_CONFIG_SIZE              (64UL * 1024UL)
+#define SMIB_APPLICATION_BASE         0x08020000UL
+#define SMIB_APPLICATION_SIZE         (384UL * 1024UL)
+
+#define SMIB_IMAGE_MAGIC              0x534D4942UL
+#define SMIB_IMAGE_TYPE_APPLICATION   0x00000002UL
+
+#define SMIB_CONFIG_MAGIC             0x53434647UL
+#define SMIB_CONFIG_VERSION           1UL
+#define SMIB_BOOT_FLAG_NORMAL         0x00000000UL
+#define SMIB_BOOT_FLAG_FORCE_BOOT     0xB00710ADUL
+#define SMIB_APP_FLAG_INVALID         0x00000000UL
+#define SMIB_APP_FLAG_VALID           0xA991CA7EUL
+
+#endif

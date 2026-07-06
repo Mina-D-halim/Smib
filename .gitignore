@@ -1,0 +1,30 @@
+# Build outputs
+build/
+_buildcheck/
+bin/
+obj/
+firmware/build/
+**/build/
+**/bin/
+**/obj/
+
+# Generated firmware artifacts
+*.elf
+*.hex
+*.bin
+*.map
+
+# Archives and packages
+*.rar
+*.zip
+*.7z
+
+# IDE/user-local files
+.vs/
+.vscode/.browse.VC.db*
+*.user
+*.suo
+
+# Logs/temp
+*.log
+*.tmp

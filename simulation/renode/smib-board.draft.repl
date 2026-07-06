@@ -1,0 +1,30 @@
+# Draft SMIB Renode platform.
+#
+# This file is intentionally not final. The exact MCU must be confirmed before
+# this platform can be made runnable.
+
+using sysbus
+
+// TODO: Replace with the Renode-supported STM32 platform matching the real MCU.
+// cpu: CPU.CortexM @ sysbus
+//     cpuType: "cortex-m4"
+
+// TODO: Internal flash and SRAM sizes depend on the selected STM32.
+// flash: Memory.MappedMemory @ sysbus 0x08000000
+//     size: 0x00080000
+//
+// sram: Memory.MappedMemory @ sysbus 0x20000000
+//     size: 0x00020000
+
+// TODO: Add UARTs:
+// - debug console
+// - SAS/QCOM machine-side serial
+// - optional service/config serial
+
+// TODO: Add Ethernet peripheral or stub.
+
+// TODO: Add GPIOs:
+// - boot mode input
+// - status LED
+// - open collector/relay output
+// - optional card reader/display lines

@@ -1,0 +1,18 @@
+#ifndef SMIB_NETWORK_H
+#define SMIB_NETWORK_H
+
+#define SMIB_DEFAULT_MAC       "10:20:30:2C:63:76"
+#define SMIB_DEFAULT_IP        "192.168.10.116"
+#define SMIB_DEFAULT_MASK      "255.255.255.0"
+#define SMIB_DEFAULT_GATEWAY   "192.168.10.1"
+#define SMIB_DEFAULT_DNS       "0.0.0.0"
+#define SMIB_DEFAULT_NAME      "infopeak"
+#define SMIB_DEFAULT_ASSET     "1016"
+
+#define SMIB_UDP_BROWSE_PORT   30624U
+#define SMIB_TCP_COMMAND_PORT  30625U
+
+#define SMIB_PHY_ADDR_PRIMARY  0U
+#define SMIB_PHY_ADDR_FALLBACK 1U
+
+#endif

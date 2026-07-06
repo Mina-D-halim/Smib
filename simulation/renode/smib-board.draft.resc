@@ -1,0 +1,16 @@
+# Draft Renode script for the SMIB board.
+#
+# This script documents the intended bootloader simulation flow. It will become
+# runnable after the MCU/platform is finalized.
+
+mach create "smib"
+machine LoadPlatformDescription @simulation/renode/smib-board.draft.repl
+
+# TODO: Build bootloader ELF and load it here.
+# sysbus LoadELF @firmware/bootloader/build/smib_bootloader.elf
+
+# TODO: Connect UART analyzer when UART is defined in the platform.
+# showAnalyzer sysbus.uart0
+
+# TODO: Start after the platform is complete.
+# start

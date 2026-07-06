@@ -1,0 +1,67 @@
+# Ignore everything by default
+/*
+
+# Keep Git files
+!/.gitignore
+!/README.md
+!/AGENTS.md
+
+# Keep firmware source tree
+!/firmware/
+firmware/*
+
+!/firmware/application/
+!/firmware/bootloader/
+!/firmware/cmake/
+!/firmware/vendor/
+!/firmware/build-firmware.bat
+!/firmware/build-firmware.ps1
+!/firmware/CMakeLists.txt
+!/firmware/README.md
+
+# Ignore firmware build outputs
+firmware/build/
+firmware/**/build/
+firmware/**/CMakeFiles/
+firmware/**/CMakeCache.txt
+firmware/**/cmake_install.cmake
+firmware/**/build.ninja
+firmware/**/.ninja_deps
+firmware/**/.ninja_log
+
+# Ignore binaries / generated firmware files
+*.hex
+*.elf
+*.bin
+*.map
+*.lst
+*.o
+*.obj
+
+# Ignore archives
+*.rar
+*.zip
+*.7z
+
+# Ignore IDE/temp files
+.vs/
+.vscode/.browse.VC.db
+.vscode/ipch/
+*.user
+*.suo
+
+# Ignore nested git metadata inside vendor
+firmware/vendor/**/.git/
+firmware/vendor/**/.gitmodules
+
+
+# Keep SmibConfigTool
+!/tools/
+tools/*
+
+!/tools/SmibConfigTool/
+
+# Ignore .NET build outputs
+tools/**/bin/
+tools/**/obj/
+tools/**/.vs/

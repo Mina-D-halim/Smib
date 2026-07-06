@@ -1,0 +1,18 @@
+// SMIB STM32F407VET6 Renode platform.
+// Main MCU observed on board photo: STM32F407VET, treated as STM32F407VET6.
+
+using "platforms/cpus/stm32f4.repl"
+
+// Board-level controls used by the bootloader plan.
+bootButton: Miscellaneous.Button @ gpioPortA
+    -> gpioPortA@0
+
+statusLed: Miscellaneous.LED @ gpioPortD
+
+gpioPortD:
+    12 -> statusLed@0
+
+// UART assignment for first milestone:
+// - usart2: bootloader debug console and UART update path.
+// - ethernet: discovery/update path, to be connected to host network later.
+
